@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Photo Gallery</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            margin: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: navy;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        .item {
+            background-color: white;
+            border: 2px solid gray;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        .item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .caption {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+        }
+        .caption p {
+            font-weight: bold;
+            color: navy;
+        }
+        @media (max-width: 600px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Photo Gallery</h1>
+
+    <div class="gallery">
+
+        <div class="item">
+            <img src="mountain.jpg"
+                 alt="Mountain">
+            <div class="caption">
+                <p>Mountain</p>
+                <span>1</span>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="river.jpg"
+                 alt="River">
+            <div class="caption">
+                <p>River</p>
+                <span>2</span>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="ironman.webp"
+                 alt="Tony Stark">
+            <div class="caption">
+                <p>Iron Man</p>
+                <span>3</span>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="captain.jpg"
+                 alt="Captain America">
+            <div class="caption">
+                <p>Captain America</p>
+                <span>4</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
