@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Lab 4 - Navigation Bar</title>
+    <style>
+        ul {
+            list-style: none;
+            background-color: rgb(128, 53, 0);
+            padding: 20px;
+            margin: 2;
+            text-align: center;
+        }
+        li {
+            display: inline-block;
+            margin: 10px 20px;
+        }
+        a {
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            font-size: 25px;
+        }
+        a:hover {
+            color: rgb(255, 0, 21);
+        }
+        h1 {
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            li {
+                display: block;
+                margin: 20px;
+            }
+            ul {
+                text-align: left;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <h1>My Website</h1>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <h2 id="home">Home</h2>
+    <p>Welcome to mywebsite </p>
+    <h2 id="about">About</h2>
+    <p>about section.</p>
+    <h2 id="services">Services</h2>
+    <p>services.</p>
+    <h2 id="contact">Contact</h2>
+    <p>Contact for more information.</p>
+</body>
+</html>
