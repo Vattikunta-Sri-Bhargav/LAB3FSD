@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Lab 3 - Positioning</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 10;
+        }
+        h1 {
+            text-align: left;
+        }
+        .static {
+            position: static;
+            background-color: rgb(195, 230, 173);
+            padding: 10px;
+            margin: 15px;
+        }
+        .relative {
+            position: relative;
+            top: 10px;
+            left: 30px;
+            background-color: rgb(238, 175, 144);
+            padding: 15px;
+            margin: 10px;
+        }
+        .image {
+            float: left;
+            width: 150px;
+            height: 140px;
+            margin-right: 15px;
+        }
+        .paragraph {
+            font-size: 20px;
+            text-align: justify;
+        }
+
+        .clear {
+            clear: both;
+        }
+        .container {
+            position: relative;
+            height: 150px;
+            background-color: lightyellow;
+            padding: 10px;
+        }
+        .sidebar {
+            position: absolute;
+            left: 10px;
+            top: 10px;
+            width: 150px;
+            height: 150px;
+            background-color: rgb(149, 0, 255);
+            padding: 10px;
+        }
+        .content {
+            margin-left: 190px;
+            background-color: rgb(173, 225, 230);
+            padding: 15px;
+            height: 140px;
+        }
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        .space {
+            height: 80px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        Fixed Header
+    </div>
+    <div class="space"></div>
+    <h1>CSS Positioning and Float</h1>
+    <h2> Static and Relative</h2>
+    <div class="static">
+        Static Position
+    </div>
+    <div class="relative">
+         Relative Position
+    </div>
+    <br><br>
+    <h2>Float Image</h2>
+    <img class="image"
+         src="image.webp"
+         alt="Sample image">
+    <p class="paragraph">
+       hii this bhargav from AIEC sem-5.
+       i from amaravati,palnadu dist
+    </p>
+    <div class="clear"></div>
+    <h2> Two Column Layout</h2>
+    <div class="container">
+        <div class="sidebar">
+             Menu
+            <p>Home</p>
+            <p>About</p>
+        </div>
+        <div class="content">
+            <h3> full Content</h3>
+            <p>content area here will be there</p>
+        </div>
+    </div>
+    <br><br>
+    <h2> Fixed Header</h2>
+    <p>
+       header is at top fixed place
+    </p>
+    <p style="margin-top:30px;">
+        This is the bottom of the page.
+    </p>
+</body>
+</html>
