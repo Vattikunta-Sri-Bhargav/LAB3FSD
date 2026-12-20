@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Lab 1</title>
+    <style>
+        p {
+            color: blue;
+            font-size: 18px;
+        }
+        #box {
+            background-color: lightyellow;
+            border: 2px solid orange;
+            padding: 15px;
+        }
+        .item {
+            color: rgb(0, 23, 128);
+            font-weight: bold;
+        }
+        a[href*="http"] {
+            color: red;
+            text-decoration: none;
+        }
+        a:hover {
+            color: purple;
+            background-color: yellow;
+        }
+        p::first-letter {
+            font-size: 20px;
+            color: red;
+        }
+        li:nth-child(even) {
+            background-color: lightblue;
+        }
+        h2::before {
+            content: "* ";
+            color: rgb(0, 255, 34);
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1>youtube</h1>
+    <h2>facebook</h2>
+    <p>instagram</p>
+    <div id="box">
+       snapchat
+    </div>
+    <h2>My names</h2>
+    <ul>
+        <li class="item">bhargav</li>
+        <li>sri</li>
+        <li class="item">eswar</li>
+        <li>zoro</li>
+        <li class="item">john</li>
+        <li>tejesh</li>
+    </ul>
+    <h2>Useful Links</h2>
+    <a href="https://www.google.com">Google Website</a>
+    <br><br>
+    <a href="https://www.youtube.com">YouTube Website</a>
+</body>
+</html>
